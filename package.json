@@ -80,7 +80,7 @@
     "./StringKey": "./dist/types/StringKey.js",
     "./Truthy": "./dist/types/Truthy.js"
   },
-  "packageManager": "bun@1.2.11",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "build": "tsc -p .",
     "test": "bun test",
