@@ -82,8 +82,9 @@
   },
   "packageManager": "bun@1.2.11",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "tsc -p ."
+    "build": "tsc -p .",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit && tsc -p test"
   },
   "repository": {
     "type": "git",
@@ -158,7 +159,7 @@
     "isTruly",
     "isTruely",
     "Mutable",
-	"Prettify",
+    "Prettify",
     "Project",
     "StringKey",
     "Truthy",
@@ -168,6 +169,7 @@
   "license": "MIT",
   "devDependencies": {
     "@nesvet/eslint-config": "^2.0.52",
+    "@types/bun": "^1.5.0",
     "typescript": "^5.8.3"
   }
 }
